@@ -1,0 +1,220 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1120;
+    color: white;
+}
+
+/* Navigation */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #111827;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 28px;
+}
+
+.logo span,
+h1 span {
+    color: cyan;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: cyan;
+}
+
+#themeBtn {
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+/* Home */
+
+.home {
+    min-height: 90vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 50px 8%;
+    gap: 30px;
+}
+
+.home-content h1 {
+    font-size: 55px;
+    margin: 10px 0;
+}
+
+.home-content h2 {
+    color: cyan;
+    margin-bottom: 15px;
+}
+
+.home-content p {
+    color: #bbb;
+    margin-bottom: 25px;
+    line-height: 1.7;
+}
+
+.profile img {
+    width: 260px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 3px solid cyan;
+}
+
+.btn {
+    display: inline-block;
+    background: cyan;
+    color: black;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+/* Sections */
+
+section:not(.home) {
+    padding: 100px 8%;
+    text-align: center;
+    min-height: 50vh;
+}
+
+section h1 {
+    font-size: 38px;
+    margin-bottom: 30px;
+}
+
+#about p {
+    max-width: 700px;
+    margin: auto;
+    color: #bbb;
+    line-height: 2;
+}
+
+/* Skills */
+
+.skill-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.skill-list div {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 10px;
+    color: cyan;
+    font-size: 20px;
+}
+
+/* Projects */
+
+.project-card {
+    background: #1e293b;
+    padding: 30px;
+    margin: 20px auto;
+    max-width: 650px;
+    border-radius: 12px;
+}
+
+.project-card p {
+    color: #bbb;
+    margin-top: 15px;
+}
+
+/* Contact */
+
+#contact p {
+    margin: 15px;
+}
+
+/* Footer */
+
+footer {
+    background: #111827;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Light mode */
+
+.light-mode {
+    background: #f4f4f4;
+    color: #111;
+}
+
+.light-mode header,
+.light-mode footer {
+    background: #ddd;
+}
+
+.light-mode nav a {
+    color: #111;
+}
+
+.light-mode .project-card,
+.light-mode .skill-list div {
+    background: #e0e7ef;
+    color: #111;
+}
+
+/* Mobile responsive */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav {
+        width: 100%;
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    .home {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .home-content h1 {
+        font-size: 38px;
+    }
+
+    .skill-list {
+        grid-template-columns: 1fr;
+    }
+}
